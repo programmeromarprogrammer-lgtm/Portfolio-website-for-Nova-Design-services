@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nova Design</title>
+<style>
+body{font-family:Arial,sans-serif;margin:0;background:#111;color:#fff}
+header{background:linear-gradient(45deg,#291FFD,#111);padding:60px 20px;text-align:center}
+nav{background:#1a1a1a;padding:15px;text-align:center}
+nav a{color:#fff;margin:0 15px;text-decoration:none}
+section{padding:40px 20px;max-width:1000px;margin:auto}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px}
+.card{background:#1e1e1e;padding:20px;border-radius:12px}
+.portfolio{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px}
+.item{background:#222;height:220px;border-radius:10px;display:flex;align-items:center;justify-content:center}
+.btn{display:inline-block;background:#291FFD;color:#fff;padding:12px 24px;border-radius:8px;text-decoration:none}
+footer{text-align:center;padding:20px;background:#1a1a1a}
+</style>
+</head>
+<body>
+<header><header>
+<img src="./Nova.png"
+width="140"
+style="border-radius:50%;margin-bottom:15px;">
+
+<h1>Nova Design</h1>
+<p>Graphic Design • Social Media Management • Web Design</p>
+<a class="btn" href="https://wa.me/201018496877">تواصل عبر واتساب</a>
+</header>
+
+<nav>
+<a href="#services">الخدمات</a>
+<a href="#portfolio">الأعمال</a>
+<a href="#about">من نحن</a>
+<a href="#contact">تواصل</a>
+</nav>
+
+<section id="services">
+<h2>خدماتنا</h2>
+<div class="cards">
+<div class="card">تصميمات السوشيال ميديا</div>
+<div class="card">تصميم الشعارات Logo</div>
+<div class="card">تصميم المواقع</div>
+<div class="card">إدارة صفحات السوشيال ميديا</div>
+<div class="card">تصميم CV احترافي</div>
+<div class="card">تصميم كروت شخصية وهوية بصرية</div>
+</div>
+</section>
+
+<section id="portfolio">
+<h2>معرض الأعمال</h2>
+<div class="portfolio">
+<div class="item">أضف تصميمك هنا</div>
+<div class="item">أضف تصميمك هنا</div>
+<div class="item">أضف تصميمك هنا</div>
+<div class="item">أضف تصميمك هنا</div>
+</div>
+</section>
+
+<section id="about">
+<h2>من نحن</h2>
+<p>Nova Design تقدم خدمات تصميم احترافية تساعد المشاريع على بناء هوية قوية وزيادة حضورها الرقمي.</p>
+</section>
+
+<section id="contact">
+<h2>تواصل معنا</h2>
+<p>واتساب: 01018496877</p>
+<a class="btn" href="https://wa.me/201018496877">راسلنا الآن</a>
+</section>
+
+<footer>© 2026 Nova Design - All Rights Reserved</footer>
+
+<!-- زر الصعود لأعلى -->
+<button id="topBtn" onclick="topFunction()">↑</button>
+
+<style>
+#topBtn {
+  position: fixed;
+  bottom: 20px;
+  left: 20px;
+  z-index: 99;
+  border: none;
+  outline: none;
+  background: #291FFD;
+  color: white;
+  cursor: pointer;
+  padding: 15px;
+  border-radius: 50%;
+  font-size: 20px;
+  width: 55px;
+  height: 55px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+#topBtn:hover {background: #1d0fc7;}
+</style>
+
+<script>
+function topFunction() {
+  window.scrollTo({top: 0, behavior: "smooth"});
+}
+</script>
+
+</body>
+</html>
